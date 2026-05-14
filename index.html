@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Bowling Lanes</title>
+  <meta name="description" content="Pocket Bowling Lanes is a quick skill-based bowling puzzle game for iPhone and iPad.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0e1234;
+      --panel: #151d46;
+      --ink: #f3f8ff;
+      --muted: #b9c8de;
+      --line: #3f8cc7;
+      --accent: #76e6ff;
+      --warm: #f7d36a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Avenir, "Avenir Next", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(70, 127, 207, 0.36), transparent 38rem),
+        linear-gradient(180deg, #111741 0%, var(--bg) 58%, #090d24 100%);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); }
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    header {
+      min-height: 92vh;
+      display: grid;
+      align-items: center;
+      padding: 48px 0 28px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+      gap: 48px;
+      align-items: center;
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 800;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      font-size: 0.88rem;
+    }
+    h1 {
+      margin: 12px 0 18px;
+      font-size: clamp(3rem, 8vw, 6.8rem);
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+    .lead {
+      max-width: 680px;
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.34rem);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 22px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(63, 140, 199, 0.18);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 800;
+    }
+    .button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #071024;
+    }
+    .phone {
+      width: min(100%, 390px);
+      margin: 0 auto;
+      border: 1px solid rgba(118, 230, 255, 0.34);
+      border-radius: 28px;
+      overflow: hidden;
+      background: #070b20;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.42);
+    }
+    .phone img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    main {
+      padding: 24px 0 72px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .feature {
+      padding: 22px;
+      border: 1px solid rgba(118, 230, 255, 0.18);
+      border-radius: 8px;
+      background: rgba(21, 29, 70, 0.72);
+    }
+    .feature h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      letter-spacing: 0;
+    }
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+    }
+    .screens {
+      margin-top: 36px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .screens img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid rgba(118, 230, 255, 0.18);
+      background: var(--panel);
+    }
+    footer {
+      padding: 28px 0 40px;
+      border-top: 1px solid rgba(118, 230, 255, 0.16);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    @media (max-width: 820px) {
+      header { min-height: auto; }
+      .hero, .grid, .screens { grid-template-columns: 1fr; }
+      .phone { max-width: 320px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <section>
+        <div class="eyebrow">SpriteKit bowling puzzles</div>
+        <h1>Pocket Bowling Lanes</h1>
+        <p class="lead">Aim, set the power, and clear neon lanes in compact bowling challenges. Unlock frames, collect stars, and master tricky pin layouts on iPhone and iPad.</p>
+        <div class="actions">
+          <a class="button primary" href="#screenshots">View Screenshots</a>
+          <a class="button" href="privacy.html">Privacy Policy</a>
+        </div>
+      </section>
+      <figure class="phone" aria-label="Pocket Bowling Lanes screenshot">
+        <img src="AppStoreAssets/screenshots/iPhone_6_9/01.png" alt="Pocket Bowling Lanes main menu">
+      </figure>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="grid" aria-label="Game features">
+      <article class="feature">
+        <h2>Quick Skill Throws</h2>
+        <p>Drag, aim, and release with simple touch controls tuned for short, satisfying sessions.</p>
+      </article>
+      <article class="feature">
+        <h2>Level Progression</h2>
+        <p>Clear frames, unlock new layouts, and chase better star ratings as the lanes get tougher.</p>
+      </article>
+      <article class="feature">
+        <h2>Neon Lane Physics</h2>
+        <p>Responsive SpriteKit collisions make every pin hit, rebound, and near miss feel lively.</p>
+      </article>
+    </section>
+    <section id="screenshots" class="screens" aria-label="Screenshots">
+      <img src="AppStoreAssets/screenshots/iPhone_6_9/01.png" alt="Main menu with play and level buttons">
+      <img src="AppStoreAssets/screenshots/iPhone_6_9/02.png" alt="Pocket Bowling lane gameplay">
+      <img src="AppStoreAssets/screenshots/iPhone_6_9/03.png" alt="Level select and progression">
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div>Copyright (c) 2026 Hengbo Zail. All rights reserved.</div>
+      <div>Developer account: <a href="mailto:hengbozail@163.com">hengbozail@163.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
